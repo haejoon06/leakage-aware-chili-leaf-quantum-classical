@@ -1,0 +1,9 @@
+{
+  "rows": 5000,
+  "dimension": 384,
+  "reused_from_near_bank": 3799,
+  "newly_extracted": 1201,
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "device": "cuda:0",
+  "sha256": "7c5b9cda2daa96cccc4d30f08c756a08e776528400a8eaf639190cf1aea0ce59"
+}

@@ -1,0 +1,76 @@
+project:
+  name: chili_ijesty_reviewer_experiments
+  feature_bank_near: artifacts/jacost/features/dinov2_features.npz
+  feature_bank_all: artifacts/ijesty_reviewer_experiments/features/dinov2_all_5000.npz
+  manifests:
+    random_stratified: data/manifests/random_stratified.csv
+    exact_grouped: data/manifests/exact_grouped.csv
+    near_style_grouped: data/manifests/near_style_grouped.csv
+  classes:
+  - Healthy Leaf
+  - Leaf Curl
+  - Spot Leaf
+  - Whitefly Leaf
+  - Yellowish Leaf
+  seeds:
+  - 11
+  - 22
+  - 33
+  - 44
+  - 55
+  - 66
+  - 77
+  - 88
+  - 99
+  - 111
+  train_per_class: 300
+  backbone: vit_small_patch14_dinov2.lvd142m
+  feature_batch_size: 64
+  feature_workers: 4
+  output_dir: artifacts/reproduction
+matched_classical:
+  representation: lda4
+  logistic_c:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 3.0
+  - 10.0
+  - 30.0
+  - 100.0
+  linear_svm_c:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 3.0
+  - 10.0
+  - 30.0
+  - 100.0
+  rbf_svm_c:
+  - 0.1
+  - 0.3
+  - 1.0
+  - 3.0
+  - 10.0
+  - 30.0
+  rbf_svm_gamma:
+  - scale
+  - 0.003
+  - 0.01
+  - 0.03
+  - 0.1
+  - 0.3
+  - 1.0
+quantum:
+  source_selection: artifacts/jacost_improved/selection.json
+  source_final: artifacts/jacost_improved/final
+  vqc_epochs: 120
+  vqc_patience: 15
+  vqc_batch_size: 32
+  vqc_label_smoothing: 0.03
+leakage_ablation:
+  representation: pca128
+  family: rbf_svm
+  C: 10.0
+  gamma: 0.003
+  bootstrap_resamples: 3000

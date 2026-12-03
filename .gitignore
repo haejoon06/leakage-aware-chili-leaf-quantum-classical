@@ -1,0 +1,7 @@
+data/raw/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+artifacts/reproduction/
+*.log
+.DS_Store

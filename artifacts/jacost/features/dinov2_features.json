@@ -1,0 +1,16 @@
+{
+  "rows": 3799,
+  "feature_dim": 384,
+  "class_counts": {
+    "Healthy Leaf": 563,
+    "Leaf Curl": 760,
+    "Spot Leaf": 815,
+    "Whitefly Leaf": 874,
+    "Yellowish Leaf": 787
+  },
+  "split_counts": {
+    "test": 577,
+    "train": 2638,
+    "val": 584
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qsvc",
+  "seed": 111,
+  "accuracy": 0.9272097053726169,
+  "balanced_accuracy": 0.9242621813135379,
+  "macro_f1": 0.9254212655334312,
+  "weighted_f1": 0.9270563440554005,
+  "mcc": 0.9085963085667752,
+  "macro_roc_auc": 0.9905152814587768,
+  "nll": 0.23285922642726897,
+  "brier": 0.11138174879835253,
+  "ece": 0.021492802761161982,
+  "fit_seconds": 4.91162389999954,
+  "val_macro_f1": 0.9533752921652997,
+  "circuit": {
+    "qubits": 4,
+    "depth": 1,
+    "single_qubit_gates": 16,
+    "two_qubit_gates": 4,
+    "trainable_circuit_parameters": 12
+  }
+}

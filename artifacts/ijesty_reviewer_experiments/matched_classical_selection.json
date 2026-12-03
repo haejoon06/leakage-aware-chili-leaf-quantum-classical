@@ -1,0 +1,37 @@
+{
+  "selection_source": "validation only across ten fixed seeds",
+  "models": {
+    "linear_svm": {
+      "representation": "lda4",
+      "train_per_class": 300,
+      "params": {
+        "C": 0.1
+      },
+      "val_macro_f1_mean": 0.9632231943242667,
+      "val_macro_f1_std": 0.005433159030029413,
+      "val_accuracy_mean": 0.9647260273972602
+    },
+    "logistic_regression": {
+      "representation": "lda4",
+      "train_per_class": 300,
+      "params": {
+        "C": 0.1
+      },
+      "val_macro_f1_mean": 0.9614459489905698,
+      "val_macro_f1_std": 0.005732725899584525,
+      "val_accuracy_mean": 0.9626712328767123
+    },
+    "rbf_svm_lda4": {
+      "representation": "lda4",
+      "train_per_class": 300,
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "val_macro_f1_mean": 0.9631524599743251,
+      "val_macro_f1_std": 0.00537272459793735,
+      "val_accuracy_mean": 0.9645547945205479
+    }
+  },
+  "test_used": false
+}

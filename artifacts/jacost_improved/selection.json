@@ -1,0 +1,35 @@
+{
+  "frozen_at": "2026-10-09T17:48:19.481876+07:00",
+  "selection_source": "validation only",
+  "classical": {
+    "family": "rbf_svm",
+    "reducer": "pca128",
+    "params": "{\"C\": 10.0, \"gamma\": 0.003}",
+    "val_macro_f1": 0.998326359832636,
+    "val_accuracy": 0.9982876712328768,
+    "fit_seconds": 0.2397977999935392
+  },
+  "qsvc": {
+    "representation": "lda4",
+    "dimension": 4,
+    "depth": 1,
+    "C": 3.0,
+    "train_per_class": 300,
+    "val_macro_f1_mean": 0.9568003488925784,
+    "val_macro_f1_std": 0.0061025309117689,
+    "val_accuracy_mean": 0.9583333333333334,
+    "fit_seconds_mean": 0.0086970666695075
+  },
+  "vqc": {
+    "representation": "lda4",
+    "dimension": 4,
+    "depth": 2,
+    "learning_rate": 0.01,
+    "train_per_class": 300,
+    "val_macro_f1_mean": 0.8527553440603715,
+    "val_macro_f1_std": 0.0111942048553826,
+    "val_accuracy_mean": 0.8550228310502282,
+    "fit_seconds_mean": 73.37917193332396
+  },
+  "test_was_not_used_for_selection": true
+}
